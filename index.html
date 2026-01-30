@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eduka - Start Your Beautiful And Bright Future</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Using FontAwesome for icons (standard practice for these types of layouts) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .move-up {
+            transform: translateY(-32px);
+            /* value adjust kar sakte ho */
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="social-icons">
+                <span>Follow Us:</span>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="contact-info">
+                <span><i class="fas fa-map-marker-alt"></i> 250 Seafield Road, New York</span>
+                <span><i class="fas fa-envelope"></i> info@company.com</span>
+                <span><i class="fas fa-phone-alt"></i> +1 123 456 7890</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-graduation-cap"></i></span>
+                <span class="logo-text">eduka</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="#">Admission</a></li>
+                <li><a href="#contact"> Get in touch</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary">JOIN NOW</a>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <!-- Hero Section -->
+    <header class="hero-section">
+
+        <style>
+            .word-wrapper {
+                display: inline-block;
+                position: relative;
+                min-width: 9ch;
+                /* longest word ke hisaab se */
+                height: 1.2em;
+                overflow: hidden;
+                vertical-align: bottom;
+            }
+
+            .highlight {
+                position: absolute;
+                left: 0;
+                top: 0;
+                color: #ffb703;
+                white-space: nowrap;
+                opacity: 0;
+                transform: translateY(100%);
+                transition: opacity 0.7s ease, transform 0.7s ease;
+            }
+
+            .highlight.show {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+            .highlight.hide {
+                opacity: 0;
+                transform: translateY(-100%);
+            }
+        </style>
+
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content">
+            <div class="hero-text-wrapper">
+
+                <p class="welcome-text"><i class="far fa-star"></i> WELCOME TO EDUKA!</p>
+
+                <h1>
+                    Start Your Beautiful And
+                    <span class="word-wrapper">
+                        <span class="highlight show" id="changing-word">Bright</span>
+                    </span>
+                    Future
+                </h1>
+
+                <p class="hero-description">
+                    There are many variations of passages of Lorem Ipsum available, but the majority have suffered
+                    alteration in some form, by injected humour.
+                </p>
+
+                <div class="hero-buttons move-up">
+                    <a href="#" class="btn btn-primary-hero">
+                        ABOUT US <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#" class="btn btn-white-hero">
+                        LEARN MORE <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+
+            </div>
+        </div>
+
+        <script>
+            const words = [
+                "Bright",
+                "Successful",
+                "Creative",
+                "Smart",
+                "Confident",
+                "Powerful"
+            ];
+
+            let index = 0;
+            const word = document.getElementById("changing-word");
+
+            setInterval(() => {
+                word.classList.remove("show");
+                word.classList.add("hide");
+
+                setTimeout(() => {
+                    index = (index + 1) % words.length;
+                    word.textContent = words[index];
+
+                    word.classList.remove("hide");
+                    word.classList.add("show");
+                }, 700);
+            }, 3000);
+        </script>
+
+    </header>
+
+    <!-- Features Section (Overlapping Cards) -->
+    <section class="features-section">
+        <div class="container">
+            <div class="features-grid reveal">
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="card-number">01</div>
+                    <div class="icon-circle">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3>Publication</h3>
+                    <p>Choose us to publish your research smoothly and reach the right audience through trusted journals
+                        and platforms.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <div class="card-number">02</div>
+                    <div class="icon-circle">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>UG/PG Admission </h3>
+                    <p>Dream university? eduka gets you into top UGC-recognized UG/PG programs—hassle-free.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <div class="card-number">03</div>
+                    <div class="icon-circle">
+                        <i class="fas fa-book-reader"></i>
+                    </div>
+                    <h3>PHD Admission </h3>
+                    <p> eduka supports your PhD journey with UGC-approved admissions and complete research assistance.
+                    </p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="feature-card">
+                    <div class="card-number">04</div>
+                    <div class="icon-circle">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <h3>Research Support</h3>
+                    <p>Expect high-quality, plagiarism-free content in your thesis, dissertation, research paper,
+                        synopsis and other academic writings.</p>
+                </div>
+                <!-- Feature 5 (New) -->
+                <div class="feature-card">
+                    <div class="card-number">05</div>
+                    <div class="icon-circle">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Honorary Doctorate </h3>
+                    <p>Earn prestigious recognition with an honorary doctorate that honors your achievements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container about-container reveal">
+            <div class="about-images">
+                <div class="image-col">
+                    <div class="image-wrapper img-1"
+                        style="background-color: #eee; height: 300px; border-radius: 100px 100px 0 0;">
+                        <!-- Replaced image with a new source -->
+                        <img src="clg.jpeg" alt="Student"
+                            style="width:100%; height:100%; object-fit:cover; border-radius: 100px 100px 0 0;">
+                    </div>
+                    <div class="stat-badge">
+                        <div class="icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="text">Successful<br>Students</div>
+                    </div>
+                </div>
+                <div class="image-col offset">
+                    <div class="image-wrapper img-2"
+                        style="background-color: #ddd; height: 180px; width: 180px; border-radius: 50%; margin-bottom: 20px;">
+                        <img src="00.jpeg" alt="Group"
+                            style="width:100%; height:100%; object-fit:cover; border-radius: 50%;">
+                    </div>
+                    <div class="image-wrapper img-3"
+                        style="background-color: #eee; height: 250px; border-radius: 0 0 100px 100px;">
+                        <img src="001.jpeg" alt="Students"
+                            style="width:100%; height:100%; object-fit:cover; border-radius: 0 0 100px 100px;">
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <h5 class="section-subtitle"><i class="fas fa-star"></i> ABOUT US</h5>
+                <h2 class="section-title">Our Edukation System <span class="highlight">Inspires</span> You More.</h2>
+                <p class="section-text">
+                    There are many variations of passages of Lorem Ipsum available, but the majority have suffered
+                    alteration in some form, by injected humour, or randomised words which don't look even slightly
+                    believable.
+                </p>
+
+                <div class="about-features">
+                    <div class="about-feature-item">
+                        <div class="af-icon"><i class="fas fa-book-open"></i></div>
+                        <div class="af-text">
+                            <h4>Renowed University Partnerships </h4>
+                            <p> We collaborates with
+                                prestigious universities across
+                                India, ensuring the quality and
+                                credibility of the courses offered
+                                on our platform..</p>
+                        </div>
+                    </div>
+                    <div class="about-feature-item">
+                        <div class="af-icon"><i class="fas fa-globe"></i></div>
+                        <div class="af-text">
+                            <h4>International Hubs</h4>
+                            <p>A wide range of cover and programs section of it looking varied.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-quote">
+                    <p>“Choose Aimlay for end-to-end
+                        support throughout your educational journey. Our platform provides comprehensive assistance to
+                        working
+                        professionals, from the initial stages of course selection to the completion of your studies..”
+                    </p>
+                    <div class="quote-number">99</div>
+                </div>
+
+                <div class="about-actions">
+                    <a href="#" class="btn btn-primary">READ MORE <i class="fas fa-arrow-right"></i></a>
+                    <div class="contact-action">
+                        <div class="phone-icon"><i class="fas fa-phone"></i></div>
+                        <div class="phone-text">
+                            <span>Call Now</span>
+                            <strong>+1 123 456 7890</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container stats-grid">
+            <div class="stat-item">
+                <div class="stat-icon"><i class="fas fa-book"></i></div>
+                <div class="stat-info">
+                    <h3>500</h3>
+                    <p>Total Courses</p>
+                </div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-icon"><i class="fas fa-users"></i></div>
+                <div class="stat-info">
+                    <h3>1900</h3>
+                    <p>Our Students</p>
+                </div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                <div class="stat-info">
+                    <h3>750</h3>
+                    <p>Skilled Lecturers</p>
+                </div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+                <div class="stat-info">
+                    <h3>30</h3>
+                    <p>Win Awards</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Header -->
+    <section class="courses-header reveal">
+        <div class="container">
+
+            <h5 class="section-subtitle centered"><i class="fas fa-star"></i> OUR COURSES</h5>
+            <h2 class="section-title centered">Let's Check Our <span class="highlight">Courses</span></h2>
+            <p class="section-text centered">It is a long established fact that a reader will be distracted by the
+                readable content of a page when looking at its layout.</p>
+        </div>
+    </section>
+
+    <!-- Courses Grid -->
+    <section class="courses-grid-section" id="courses">
+        <div class="container">
+            <div class="courses-grid reveal">
+                <!-- Course 1 -->
+
+                <div class="course-card">
+                    <a href="m-ed-course.html">
+                        <div class="course-image">
+                            <img src="course1.jpeg" alt="Course 1">
+                            <span class="course-price">$55.00</span>
+
+                        </div>
+                        <div class="course-content">
+                            <div class="course-meta">
+                                <span><i class="far fa-user"></i> M.Ed.Course 2025 </span>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (2.5k)
+
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <!-- Course 2 -->
+                <div class="course-card">
+                    <a href="b-ed-course.html" style="display: block; color: inherit;">
+                        <div class="course-image">
+                            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80"
+                                alt="Course 2">
+                            <span class="course-price">$55.00</span>
+                        </div>
+                        <div class="course-content">
+                            <div class="course-meta">
+                                <span><i class="far fa-user"></i> B.Ed Full Form: </span>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (2.5k)
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <!-- Course 3 -->
+                <div class="course-card">
+                    <a href="m-tech-course.html" style="display: block; color: inherit;">
+                        <div class="course-image">
+                            <img src="course3.jpeg" alt="Course 3">
+                            <span class="course-price">$55.00</span>
+                        </div>
+                        <div class="course-content">
+                            <div class="course-meta">
+                                <span><i class="far fa-user"></i> MTech Full Form: </span>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (2.5k)
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <!-- Course 4 -->
+                <div class="course-card">
+                    <a href="m-sc-course.html" style="display: block; color: inherit;">
+                        <div class="course-image">
+                            <img src="course4.jpeg" alt="Course 1">
+                            <span class="course-price">$55.00</span>
+                        </div>
+                        <div class="course-content">
+                            <div class="course-meta">
+                                <span><i class="far fa-user"></i> MS.c Full Form </span>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (2.5k)
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <!-- Course 5 -->
+                <div class="course-card">
+                    <a href="m-sc-course.html" style="display: block; color: inherit;">
+                        <div class="course-image">
+                            <img src="course5.jpeg" alt="Course 2">
+                            <span class="course-price">$55.00</span>
+                        </div>
+                        <div class="course-content">
+                            <div class="course-meta">
+                                <span><i class="far fa-user"></i> MS.c Admission </span>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (2.5k)
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <!-- Course 6 -->
+                <div class="course-card">
+                    <a href="b-sc-course.html" style="display: block; color: inherit;">
+                        <div class="course-image">
+                            <img src="course6.jpeg" alt="Course 3">
+                            <span class="course-price">$55.00</span>
+                        </div>
+                        <div class="course-content">
+                            <div class="course-meta">
+                                <span><i class="far fa-user"></i> Bsc Admission 2025 </span>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (2.5k)
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>\
+    </div>
+
+    </div>
+
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h5 class="section-subtitle centered"><i class="fas fa-star"></i> TESTIMONIALS</h5>
+            <h2 class="section-title centered">What Our Students <span class="highlight">Say</span></h2>
+
+            <div class="testimonials-grid reveal">
+                <!-- Review 1 -->
+                <div class="testimonial-card">
+                    <div class="t-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="t-text">"Eduka has completely transformed my career path. The courses are well-structured
+                        and the instructors are top-notch."</p>
+                    <div class="t-user">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80"
+                            alt="User">
+                        <div class="t-info">
+                            <h4>Sarah Johnson</h4>
+                            <span>Web Developer</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 2 -->
+                <div class="testimonial-card">
+                    <div class="t-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="t-text">"The flexibility of the online classes allowed me to work and study at the same
+                        time. Highly recommended!"</p>
+                    <div class="t-user">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80"
+                            alt="User">
+                        <div class="t-info">
+                            <h4>Michael Chen</h4>
+                            <span>Data Analyst</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 3 -->
+                <div class="testimonial-card">
+                    <div class="t-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="t-text">"I love the community here. The resources are endless and the support team is
+                        always there to help."</p>
+                    <div class="t-user">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80"
+                            alt="User">
+                        <div class="t-info">
+                            <h4>Emily Davis</h4>
+                            <span>Graphic Designer</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section">
+        <div class="container">
+            <h5 class="section-subtitle centered"><i class="fas fa-star"></i> PRICING PLAN</h5>
+            <h2 class="section-title centered">Choose Your <span class="highlight">Plan</span></h2>
+
+            <div class="pricing-grid reveal">
+                <!-- Basic Plan -->
+                <div class="pricing-card">
+                    <div class="plan-header">
+                        <h3>Basic</h3>
+                        <div class="price">$29<span>/mo</span></div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Access to 10 Courses</li>
+                        <li><i class="fas fa-check"></i> Course Materials</li>
+                        <li><i class="fas fa-check"></i> Community Support</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Live Mentorship</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Career Guidance</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline">Get Started</a>
+                </div>
+
+                <!-- Standard Plan (Recommended) -->
+                <div class="pricing-card recommended">
+                    <div class="badge">Most Popular</div>
+                    <div class="plan-header">
+                        <h3>Standard</h3>
+                        <div class="price">$59<span>/mo</span></div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Access to 50 Courses</li>
+                        <li><i class="fas fa-check"></i> Course Materials</li>
+                        <li><i class="fas fa-check"></i> Community Support</li>
+                        <li><i class="fas fa-check"></i> Live Mentorship</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Career Guidance</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">Get Started</a>
+                </div>
+
+                <!-- Premium Plan -->
+                <div class="pricing-card">
+                    <div class="plan-header">
+                        <h3>Premium</h3>
+                        <div class="price">$99<span>/mo</span></div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Unlimited Access</li>
+                        <li><i class="fas fa-check"></i> Course Materials</li>
+                        <li><i class="fas fa-check"></i> Priority Support</li>
+                        <li><i class="fas fa-check"></i> Live Mentorship</li>
+                        <li><i class="fas fa-check"></i> Career Guidance</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section reveal" id="contact">
+        <div class="container contact-container">
+            <div class="contact-text">
+                <h5 class="section-subtitle"><i class="fas fa-star"></i> CONTACT US</h5>
+                <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+                <p>Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.
+                </p>
+                <div class="contact-details">
+                    <div class="cd-item">
+                        <div class="icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>support@eduka.com</p>
+                        </div>
+                    </div>
+                    <div class="cd-item">
+                        <div class="icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 123 456 7890</p>
+                        </div>
+                    </div>
+                    <div class="cd-item">
+                        <div class="icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>250 Seafield Road, New York</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form-wrapper">
+                <form class="contact-form">
+                    <div class="form-row">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="tel" placeholder="Phone Number" required>
+                        <select required class="form-select">
+                            <option value="" disabled selected>Current Qualification</option>
+                            <option value="highschool">High School</option>
+                            <option value="undergrad">Undergraduate</option>
+                            <option value="postgrad">Postgraduate</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <select required class="form-select full-width">
+                            <option value="" disabled selected>Service/Course Interested In</option>
+                            <option value="mphil">M.Phil</option>
+                            <option value="phd">PhD</option>
+                            <option value="ug">UG Admission</option>
+                            <option value="pg">PG Admission</option>
+                            <option value="assistance">Research Assistance</option>
+                        </select>
+                    </div>
+                    <input type="text" placeholder="Subject" required>
+                    <textarea rows="5" placeholder="Message" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h5 class="section-subtitle centered"><i class="fas fa-star"></i> FAQ</h5>
+            <h2 class="section-title centered">Frequently Asked <span class="highlight">Questions</span></h2>
+
+            <div class="faq-wrapper">
+                <div class="faq-item">
+                    <details open>
+                        <summary>How do I register for a course?</summary>
+                        <div class="faq-content">
+                            <p>Simply click on the "Join Now" button or select a course from our catalog and follow the
+                                checkout process.</p>
+                        </div>
+                    </details>
+                </div>
+                <div class="faq-item">
+                    <details>
+                        <summary>Can I get a refund if I'm not satisfied?</summary>
+                        <div class="faq-content">
+                            <p>Yes, we offer a 30-day money-back guarantee for all our courses if you are not completely
+                                satisfied.</p>
+                        </div>
+                    </details>
+                </div>
+                <div class="faq-item">
+                    <details>
+                        <summary>Do I get a certificate after completion?</summary>
+                        <div class="faq-content">
+                            <p>Absolutely! Upon successful completion of any course, you will receive a verified
+                                certificate.</p>
+                        </div>
+                    </details>
+                </div>
+                <div class="faq-item">
+                    <details>
+                        <summary>Are the lectures live or pre-recorded?</summary>
+                        <div class="faq-content">
+                            <p>Most courses are pre-recorded so you can learn at your own pace, but we also offer live
+                                mentorship sessions.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo footer-logo">
+                        <span class="logo-icon"><i class="fas fa-graduation-cap"></i></span>
+                        <span class="logo-text">eduka</span>
+                    </div>
+                    <p>Eduka is a premium education platform designed to help you achieve your career goals with
+                        world-class learning.</p>
+                    <div class="social-icons footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Courses</a></li>
+                        <li><a href="#">Instructors</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Help Center</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to get the latest news and updates.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Eduka. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Minimal script for basic interactions if needed -->
+    <script src="script.js"></script>
+    <script>
+        console.log("Eduka Loaded");
+    </script>
+</body>
+
+</html>
